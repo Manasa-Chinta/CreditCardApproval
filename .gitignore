@@ -6,3 +6,4 @@ __pycache__/
 .vscode/
 .env
 dataset/creditcard.csv
+dataset/creditcard_cleaned.csv
