@@ -1,9 +1,0 @@
-venv/
-__pycache__/
-*.pyc
-*.pkl
-.idea/
-.vscode/
-.env
-dataset/creditcard.csv
-dataset/creditcard_cleaned.csv

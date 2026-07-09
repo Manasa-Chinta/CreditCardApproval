@@ -1,1 +1,0 @@
-console.log("Credit Card Fraud Detection System Loaded");
